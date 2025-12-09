@@ -1,0 +1,8 @@
+uf,cidade,logradouro,expectedStatus,expectedContains
+SP,São Paulo,Avenida Paulista,200,"logradouro"
+SP,Sao Paulo,Avenida Paulista,200,"logradouro"
+SP,São Paulo,LogradouroQueNaoExiste,200,"[]"
+XX,São Paulo,Avenida Paulista,200,"[]"
+RJ,Duque de Caxias,Rua Que Nao Existe,200,"[]"
+MG,Betim,Rua Pará de Minas,200,"logradouro"
+RJ,Duque de Caxias,Rua do Meio,200,"[]"

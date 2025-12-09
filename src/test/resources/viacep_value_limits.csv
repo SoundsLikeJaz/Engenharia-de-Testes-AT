@@ -1,0 +1,18 @@
+uf,cidade,logradouro,expectedStatus,expectedBodyContains
+"",Sao Paulo,Avenida Paulista,400,""
+"",Rio de Janeiro,Rua das Flores,400,""
+S,Belo Horizonte,Avenida Brasil,400,""
+SP,Sao Paulo,Avenida Paulista,200,"logradouro"
+SPO,Curitiba,Rua XV de Novembro,400,""
+SP,"",Avenida Paulista,400,""
+SP,Porto Alegre,"",400,""
+SP,A,Avenida Paulista,400,"Bad Request"
+SP,BIG,Avenida Paulista,200,"[]"
+SP,BIG,Avenida Paulista,200,""
+RJ,Sao Paulo,Avenida Paulista,200,""
+MG,Sao Paulo,BIG,200,""
+SP,Sao Paulo,"",400,""
+SP,Sao Paulo,"A",400,"Bad Request"
+SP,Sao Paulo,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,200,"[]"
+
+
